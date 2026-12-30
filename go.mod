@@ -1,6 +1,6 @@
 module github.com/arduino/uno-r4-wifi-fwuploader-plugin
 
-go 1.20
+go 1.25.0
 
 // On windows the SetFeature func is not working. We're using our forked version that applies a quick hack
 // to resolve that.
@@ -27,6 +27,6 @@ require (
 	github.com/spf13/pflag v1.0.5 // indirect
 	github.com/stretchr/testify v1.8.4
 	golang.org/x/sys v0.10.0 // indirect
-	golang.org/x/text v0.11.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
